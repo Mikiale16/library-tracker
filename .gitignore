@@ -1,0 +1,8 @@
+# Maven build output
+target/
+
+# Eclipse generated (but keep .project, .classpath, .settings)
+.DS_Store
+
+# OS files
+Thumbs.db
